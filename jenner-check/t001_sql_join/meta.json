@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sql_join",
+  "source_file": "merge1.sas",
+  "source_blob_sha": "6410f9786e7902cb3e30d9835c7322e8f6c630fa",
+  "source_commit": "807389cd181d1592abe7ac3ff1bb477926334099",
+  "notes": "merge1.sas runs PROC SQL inner join and left join across student_contact and student_grades via a hardcoded local libname (/home/u59158892/My SAS Files). Replaced the libname with inline DATALINES matching the real column layout and row values recovered from the committed student_contact.sas7bdat / student_grades.sas7bdat (7 contact rows, 6 grade rows, Tammy present only in contact -- preserving the original inner-vs-left-join teaching point). The original script selects sg.gpa, but the source student_grades table has no gpa column (only test1/test2) -- selected the columns that actually exist instead of inventing data."
+}

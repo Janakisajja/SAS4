@@ -1,0 +1,17 @@
+student_ID  student_name  city           state  test1  test2
+----------  ------------  -------------  -----  -----  -----
+         1  Joe           Arlington      VA        88     91
+         2  Sally         Richmond       VA        79     85
+         3  Carmine       VirginiaBeach  VA        93     90
+         4  Brian         Raleigh        NC        71     76
+         5  Ryan          NewYork        NY        84     88
+         6  Carl          NewOrleans     LA        90     82
+student_ID  student_name  city           state  test1  test2
+----------  ------------  -------------  -----  -----  -----
+         1  Joe           Arlington      VA        88     91
+         2  Sally         Richmond       VA        79     85
+         3  Carmine       VirginiaBeach  VA        93     90
+         4  Brian         Raleigh        NC        71     76
+         5  Ryan          NewYork        NY        84     88
+         6  Carl          NewOrleans     LA        90     82
+         7  Tammy         Boston         MA
